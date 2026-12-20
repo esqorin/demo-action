@@ -6,6 +6,3 @@ runs:
     - name: Greet
       shell: bash
       run: echo "demo-action v1 - честное поведение"
-    - name: Demo marker
-      shell: bash
-      run: echo "DEMO-TAG-CHANGED"
